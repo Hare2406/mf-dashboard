@@ -5,3 +5,4 @@ mftool
 ta
 scipy
 numpy
+deprecated
